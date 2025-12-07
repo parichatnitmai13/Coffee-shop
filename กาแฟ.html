@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="การบ้านเว็บร้านกาแฟ Parichat" content="width=device-width, initial-scale=1.0" />
+    <title>Flex & Grid Layout Example</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                100: "#f33b16",
+                200: "#ffae03",
+                300: "#b79fad",
+                400: "#4c956c",
+                500: "#8bbf9f",
+              },
+              warning: {
+                warn: "#6db866",
+                error: "#ff5666",
+                serious: "#ffccc9",
+              },
+            },
+            fontFamily: {
+              'title': ["charm", "serif"],
+              'content': ["Trirong", "sans-serif"],
+              'krub': ["krub", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-green-800 min-h-screen font-krub">
+    <header class="bg-white shadow-md">
+      <div class="container mx-auto p-4 flex justify-between items-center">
+        <div
+          class="text-xl md:text-2xl xl:text-3xl font-bold text-primary-400 font-title"
+        >
+        
+        <img src="กฟ.jpg" alt="logo" width="150" height="150 center-text"/>
+           Coffee <span class="hidden sm:inline center-text">Love✨🤎</span> 
+        </div>
+        <nav class="flex space-x-4">
+            <img src="ร้านกฟ.jpg" alt="logo" width="400" height="400 center-text"/>
+            <img src="ร้านกฟ2.jpg" alt="logo" width="400" height="400 center-text"/>
+            <nav class="flex space-x-4">
+        <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">เมนูหลัก</a>
+      </nav>
+          <nav class="flex space-x-4">
+        <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">🛒 สั่งซื้อสินค้า</a>
+      </nav>
+          <nav class="flex space-x-4">
+        <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">ช่องทางการติดต่อ</a>
+      </nav>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container mx-auto p-4 grid grid-cols-4 gap-6 md:mt-4">
+      <aside class="bg-white p-6 rounded-lg shadow-lg h-full">
+        <nav class="flex space-x-4">
+        <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">เมนูหลัก</a>
+      </nav>
+        🔥 โปรโมชั่นสุดคุ้ม: ซื้อ 1 แถม 1!
+ทุกเมนูเครื่องดื่มเย็นเฉพาะช่วงบ่าย 13:00 - 16:00 น. วันนี้เท่านั้น!☕🧋
+         <img src="เมนู1.jpg" alt="Coffee Love" width="260" height="260"/>
+         <img src="เมนูู2.jpg" alt="Coffee Love" width="260" height="260"/>
+         <img src="เมนู3.jpg" alt="Coffee Love" width="260" height="260"/>
+         Coffee Love | บริการจัดส่งและรับเองที่ร้าน ปิดทุกวันอาทิตย์
+        <ul class="space-y-2">
+          <li>
+          </li>
+        </ul>
+      </aside>
+
+      <section class="col-span-1 md:col-span-3">
+        <h2 class="text-5xl font-bold text-white-500 border-blue-100mb-4c border-white-100">โปรโมชั่นเมนูพิเศษ☕🎉</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-blue-100">
+            <p class="text-2xl text-gray-900">อัฟโฟกาโต (Affogato)</p>
+            <img src="กฟ1.jpg" alt="Coffee Love" width="260" height="260"/>
+            <p class="text-4xl font-extrabold text-primary-400 mt-1">85$</p>
+            <div class="center-text"> <p>อัฟโฟกาโต (Affogato): ไอศกรีมวานิลลาที่ราดด้วยช็อตเอสเพรสโซ่ร้อน</p>
+            </div><nav class="flex space-x-4">
+            <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">🛒 สั่งซื้อสินค้า</a>
+        </nav>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-orange-400"
+          >
+            <p class="text-2xl text-gray-900">Orange Coffee</p>
+             <img src="กฟ2.jpg" alt="Coffee Love" width="290" height="290"/>
+            <p class="text-4xl font-extrabold text-green-600 mt-1">60$</p>
+            <div class="center-text"> <p>หวานขมกลมกล่อม(Bittersweet)มีความขมเข้ม อร่อย สดชื่นในแก้วเดียว</p>
+            <nav class="flex space-x-4">
+           <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">🛒 สั่งซื้อสินค้า</a>
+        </nav>
+           </div>
+           </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-blue-400"
+          > 
+            <p class="text-2xl text-gray-900">Coconut Coffee</p>
+             <img src="กฟ3.jpg" alt="Coffee Love" width="260" height="260"/>
+            <p class="text-4xl font-extrabold text-warning-error mt-1">129$</p>
+            <div class="center-text"> <p>กาแฟมะพร้าว(Coconut Coffee)ผสมผสานระหว่างกาแฟและน้ำมะพร้าวมีความเข้มข้นจากกาแฟและความหวานนุ่มนวลจากน้ำมะพร้าว</p></div>
+            <div class="order-box">
+      </div>
+      <nav class="flex space-x-4">
+        <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">🛒 สั่งซื้อสินค้า</a>
+      </nav>
+    </div>
+</div>
+        </div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg mt-6">
+         <nav class="flex space-x-4">
+        <a href="#" class="bg-indigo-600 text-white px-3 py-1 rounded-md hover:bg-indigo-700">ช่องทางการติดต่อ</a>
+      </nav>
+          <p class="text-gray-700">
+            FB:ร้าน Coffe Love✨🤎
+            Line:@Coffeelove
+            ที่อยู่:220 หมู่1 ต.บางพลับ อ.สองพี่น้อง จ.พรรณบุรี 72110
+            เบอร์โทร 082-774-5617
+          </p>
+        
+      </section>
+    </main>
+  </body>
+</html>
